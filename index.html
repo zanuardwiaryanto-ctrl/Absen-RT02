@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Absensi Anak</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Form Kehadiran Anak</h1>
+
+    <form id="absensiForm">
+      <input type="text" id="nama" placeholder="Nama Anak" required />
+      <input type="text" id="kelas" placeholder="Kelas" required />
+      <button type="submit">Tambah Kehadiran</button>
+    </form>
+
+    <h2>Daftar Kehadiran</h2>
+
+    <!-- Filter Tanggal -->
+    <div class="filter-tanggal">
+      <label for="filterTanggal">Filter Tanggal:</label>
+      <input type="date" id="filterTanggal" />
+      <button id="resetFilter">Reset Filter</button>
+    </div>
+
+    <!-- Tabel Kehadiran -->
+    <table id="tabelKehadiran">
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama</th>
+          <th>Kelas</th>
+          <th>Waktu</th>
+          <th>Tanggal</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Data muncul di sini -->
+      </tbody>
+    </table>
+
+    <!-- Tombol Ekspor dan Reset -->
+    <div class="actions">
+      <button id="exportExcel" class="export-button">Export ke Excel</button>
+      <button id="hapusSemua" class="hapus-button">Hapus Semua Data</button>
+    </div>
+
+  </div>
+
+  <!-- SheetJS untuk export Excel -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
